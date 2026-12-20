@@ -26,6 +26,11 @@ input {
   text-align: center;
 }
 
+footer {
+  margin: 50px;
+  border: black solid 1px;
+}
+
 table,
 th,
 td {
